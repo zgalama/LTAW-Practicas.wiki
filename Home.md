@@ -44,9 +44,9 @@ Para esta práctica estoy utilizando mi ordenador *Lenovo IdeaPad S540-13IML*, c
 
 |          |  Marca  | Modelo | Precio | Año |
 |----------|-----------|--------|-------|----------|
-| Teclado |   Razer Inc.   | Elite |150-180€| 2018     |
-| Auriculares      |Logitech  | G Pro X | 100-130€ | 2019 |
-| Ratón  |  Logitech  | G502 Hero  | 50-80€ | 2018 |
+| Teclado |   Razer Inc.   | [Elite](https://www.pccomponentes.com/razer-blackwidow-elite-teclado-gaming-green-switch) |150-180€| 2018     |
+| Auriculares      |Logitech  | [G Pro X](https://www.pccomponentes.com/logitech-g-pro-x-auriculares-gaming-inalambricos-con-lightspeed-negros) | 100-130€ | 2019 |
+| Ratón  |  Logitech  | [G502 Hero]https://www.pccomponentes.com/logitech-g502-hero-raton-gaming-25600dpi()  | 50-80€ | 2018 |
 
 ## **Enlaces**
 
