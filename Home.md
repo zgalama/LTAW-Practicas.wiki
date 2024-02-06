@@ -31,4 +31,4 @@ Para esta práctica estoy utilizando mi ordenador *Lenovo IdeaPad S540-13IML*, c
 
 ![](https://github.com/zgalama/LTAW-Practicas/blob/main/P0/licencias.jpg?raw=true)
 
-Para volver al principio, haz clic [aquí](#BienvenidosalawikideLTAW-Practicas!)
+Para volver al principio, haz clic [aquí](#Bienvenidos-a-la-wiki-de-LTAW-Practicas!)
