@@ -57,7 +57,7 @@ Para esta práctica estoy utilizando mi ordenador *Lenovo IdeaPad S540-13IML*, c
 
 ## **Licencias**
 
-![](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
+![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/Portada/CC_BY-SA_icon.png)
 
 ***
 
