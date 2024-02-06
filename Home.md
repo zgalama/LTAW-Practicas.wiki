@@ -1,12 +1,12 @@
-Bienvenidos a la wiki de LTAW-Practicas!
+# Bienvenidos a la wiki de LTAW-Practicas!
 
 ![](https://github.com/zgalama/LTAW-Practicas/blob/main/P0/portada.jpg?raw=true)
 
 ## Indice
 * [CV](#CV)
-* [Equipo técnico](#EquipoTécnico)
+* [Equipo técnico](#Equipo Técnico)
 * [Enlaces](#Enlaces)
-* [Licencia](#Licencia)
+* [Licencia](#Licencias)
 
 ## **CV**
 ¡Hola! Soy *Zaira Guadalupe Alama Loja*  
@@ -30,3 +30,5 @@ Para esta práctica estoy utilizando mi ordenador *Lenovo IdeaPad S540-13IML*, c
 ## **Licencias**
 
 ![](https://github.com/zgalama/LTAW-Practicas/blob/main/P0/licencias.jpg?raw=true)
+
+Para volver al principio, haz clic [aquí](#Bienvenidos a la wiki de LTAW-Practicas!)
