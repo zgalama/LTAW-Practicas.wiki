@@ -1,4 +1,4 @@
-# Bienvenidos a la wiki de LTAW-Practicas!
+# Bienvenidos a la wiki de LTAW Practicas!
 
 ![](https://github.com/zgalama/LTAW-Practicas/blob/main/P0/portada.jpg?raw=true)
 
