@@ -4,7 +4,7 @@
 
 ## Indice
 * [CV](#CV)
-* [Equipo técnico](#EquipoTécnico)
+* [Equipo técnico](#Equipo-Técnico)
 * [Enlaces](#Enlaces)
 * [Licencia](#Licencias)
 
