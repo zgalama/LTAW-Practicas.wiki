@@ -9,16 +9,44 @@
 * [Licencia](#Licencias)
 
 ## **CV**
-¡Hola! Soy *Zaira Guadalupe Alama Loja*  
-Actualmente estoy cursando el grado de Ingeniería de Sistemas Audiovisuales y Multimedia en la Universidad Rey Juan Carlos, en el campus de Fuenlabrada. Aparte de eso, en lo laboral soy una persona proactiva, eficiente y trabajadora. Tengo un curso realizado de [Aplicaciones Web](https://edu.gcfglobal.org/es/informatica-basica/que-son-las-aplicaciones-web/1/) y de páginas web, [HTML](https://desarrolloweb.com/home/html). Tengo carnet de conducir (**B**), carnet de manipulador de alimentos y en idiomas, el B2 de Cambridge. 
-Para la imagen que he incluido como portada, la he sacado de Pinterest, donde te dejo mi [perfil](https://www.pinterest.es/zairaalama/) para ver más inspiraciones.
+¡Hola! Soy **Zaira Guadalupe Alama Loja**  
+Actualmente estoy cursando el grado de *Ingeniería de Sistemas Audiovisuales y Multimedia* en la Universidad Rey Juan Carlos, en el campus de Fuenlabrada. Os dejo infomación técnica de mi.
+
+**Desarrollo laboral:**
+1. Moza de almacén en *El Corte Inglés*, 2023.
+2. Camarera en *Don Pepito*, 2022.
+3. Ayudante técnico de sonido, *Artlogic*, 2022.  
+
+**Habilidades:**
+* Proactiva
+* Trabajadora
+* Eficiente  
+ 
+**Datos de interés:** 
+* Carnet de conducir (**B**)
+* Carnet de manipulador de alimentos
+* Idiomas: B2 de Cambridge, Español nativo.
+* Curso de Aplicaciones Web.
+* Curso de desarrollo de Páginas web.
+
+**Redes sociales:**
+1. [Pinterest](https://www.pinterest.es/zairaalama/)
+2. [Git Hub](https://github.com/zgalama)
+3. [LinkedIn](https://www.linkedin.com/in/zaira-alama-607b97167/)  
+
 Como frase inspiradora, os dejo esta cita:
 
 > Vencer sin peligro, es ganar sin gloria.
 
 ## **Equipo Técnico**
 
-Para esta práctica estoy utilizando mi ordenador *Lenovo IdeaPad S540-13IML*, con sistema operativo **Windows**, pero utilizo el laboratorio virtual **[VNC](https://labs.eif.urjc.es/vnc/)**. Como periféricos simplemente utilizo el teclado, unos auriculares para escuchar a [Rosalía](https://es.wikipedia.org/wiki/Rosal%C3%ADa_(cantante)).
+Para esta práctica estoy utilizando mi ordenador *Lenovo IdeaPad S540-13IML*, con sistema operativo **Windows**, pero utilizo el laboratorio virtual **[VNC](https://labs.eif.urjc.es/vnc/)**. Como periféricos, os dejo esta tabla: 
+
+|          |  Marca  | Modelo | Precio | Año |
+|----------|-----------|--------|-------|----------|
+| Teclado |   Razer Inc.   | Elite |150-180€| 2018     |
+| Auriculares      |Logitech  | G Pro X | 100-130€ | 2019 |
+| Ratón  |  Logitech  | G502 Hero  | 50-80€ | 2018 |
 
 ## **Enlaces**
 
@@ -30,5 +58,7 @@ Para esta práctica estoy utilizando mi ordenador *Lenovo IdeaPad S540-13IML*, c
 ## **Licencias**
 
 ![](https://github.com/zgalama/LTAW-Practicas/blob/main/P0/licencias.jpg?raw=true)
+
+***
 
 Para volver al principio, haz clic [aquí](#Bienvenidos-a-mi-wiki)
