@@ -57,7 +57,7 @@ Para esta práctica estoy utilizando mi ordenador *Lenovo IdeaPad S540-13IML*, c
 
 ## **Licencias**
 
-![](https://github.com/zgalama/LTAW-Practicas/blob/main/P0/licencias.jpg?raw=true)
+![](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
 
 ***
 
