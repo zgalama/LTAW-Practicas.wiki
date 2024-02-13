@@ -21,6 +21,7 @@ Actualmente estoy cursando el grado de *Ingeniería de Sistemas Audiovisuales y 
 * Proactiva
 * Trabajadora
 * Eficiente  
+* Responsable
  
 **Datos de interés:** 
 * Carnet de conducir (**B**)
