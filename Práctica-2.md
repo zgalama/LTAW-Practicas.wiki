@@ -13,7 +13,7 @@
 # **Introducción**
 En esta práctica vamos a realizar avances de nuestra tienda, incluyendo una base de datos JSON, LogIn, Busqueda Autocompletado, Carrito...  
 
-Debido a que queremos que se utilicen páginas dinámicas para una eficiencia mejor, **se ha cambiado los productos** para poder tener una estructura igual a la hora de leer la base de datos y responder con la información que solicite el cliente. 
+Debido a que queremos que se utilicen páginas dinámicas para una eficiencia mejor, **se han eliminado los productos de ropa/accesorios** para poder tener una estructura igual a la hora de leer la base de datos y responder con la información que solicite el cliente.
 
 # **Práctica 2**
 ## **Back-end**
