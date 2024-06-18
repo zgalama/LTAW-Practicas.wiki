@@ -55,14 +55,17 @@ const path = require('path');
 ``` 
 
 ## **Front-end**
-Aquí, se puede observar la página con 6 tipos de artículos. Se va a seccionar en 2, uno de discografía y otro de ropa. 
+Aquí, se puede observar la página con 6 tipos de artículos. Se va a seccionar en 2, uno de discografía y otro de ropa.   
+
 ![tienda](https://github.com/zgalama/LTAW-Practicas/blob/main/P1/tienda.jpg)   
 
 Dentro de cada página, vamos a tener el artículo con varias especificaciones a la hora de agregar a carrito y de información.
-En esta práctica, los botones no estarán operativos al ser un avance de siguientes prácticas, sólo van a estar de modo estético.
+En esta práctica, los botones no estarán operativos al ser un avance de siguientes prácticas, sólo van a estar de modo estético.   
+
 ![ejemplo](https://github.com/zgalama/LTAW-Practicas/blob/main/P1/producto_ejemplo.jpg)   
 
-Cuando nos equivoquemos en la URL, saltará la página de error:
+Cuando nos equivoquemos en la URL, saltará la página de error:  
+
 ![error](https://github.com/zgalama/LTAW-Practicas/blob/main/P1/error_pagina_ejemplo.jpg)
 
 
