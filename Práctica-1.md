@@ -63,7 +63,7 @@ Aquí, se puede observar la página con 6 tipos de artículos. Se va a seccionar
 
 Dentro de cada página, vamos a tener el artículo con varias especificaciones, los botones de añadir a carrito o como tal el icono de carrito **NO FUNCIONAN**, están puestas de forma estética, en futuras prácticas se cambiará su funcionalidad.
 
-![ejemplo](https://github.com/zgalama/LTAW-Practicas/blob/main/P1/producto_ejemplo.jpg)   
+![ejemplo](https://github.com/zgalama/LTAW-Practicas/blob/main/P1/ejemplo_producto.jpg)   
 
 Cuando nos equivoquemos en la URL, saltará la página de error:  
 
