@@ -55,10 +55,43 @@ const path = require('path');
 ``` 
 
 ## **Front-end**
+Aquí, se puede observar la página con 6 tipos de artículos. Se va a seccionar en 2, uno de discografía y otro de ropa. 
+![tienda](https://github.com/zgalama/LTAW-Practicas/blob/main/P1/tienda.jpg)   
+
+Dentro de cada página, vamos a tener el artículo con varias especificaciones a la hora de agregar a carrito y de información.
+En esta práctica, los botones no estarán operativos al ser un avance de siguientes prácticas, sólo van a estar de modo estético.
+![ejemplo](https://github.com/zgalama/LTAW-Practicas/blob/main/P1/producto_ejemplo.jpg)   
+
+Cuando nos equivoquemos en la URL, saltará la página de error:
+![error](https://github.com/zgalama/LTAW-Practicas/blob/main/P1/error_pagina_ejemplo.jpg)
+
 
 ## **Mejoras**
 
-
+Las mejoras de esta página como tal son más estéticas que funcionales, se incluyen botones, secciones... Las cuales van a tener utilidad en próximas prácticas.
+También incluye un fav.ico.
 
 ## **Manual de Usuario**
+Para poder ejecutar el código de manera correcta deberás cumplir estos requisitos:
+1. Instalar Node.js
+2. Descargar la carpeta P1.
+3. Abrir el archivo *tienda.js* y, en el terminal de esta, ejecutar el siguiente comando: 
+``` 
+node tienda.js
+``` 
+4. El servidor correspondiente se habrá abierto, con puerto 9090. En tu navegador tienes que poner como URL:
+``` 
+http://localhost:9090
+``` 
+5. ¡Y listo! Disfruta de la tienda, su contenido y su código.
+
+## **Licencias**
+![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/Portada/CC_BY-SA_icon.png)
+
+***
+
+Para volver al principio, haz clic [aquí](#Bienvenidos-a-mi-wiki)
+
+
+
 
