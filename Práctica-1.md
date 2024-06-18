@@ -50,7 +50,9 @@ const path = require('path');
         'html': 'text/html',
         'css' : 'text/css',
         'avif' : 'image/avif',
-        'gif' : 'image/gif'
+        'gif' : 'image/gif',
+        'js' : 'aplication/javascript'
+
     };
 ``` 
 
