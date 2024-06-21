@@ -13,7 +13,7 @@
 # **Introducción**
 En esta práctica vamos a hacer una aplicación WEB Chat, donde se van a conectar varios usuarios en el Navegador con varios detalles como puede ser responder a comandos especiales si lo solicita el cliente (/help,list,hello,date) y sólo lo vera él.
 
-# **Práctica 2**
+# **Práctica 3**
 ## **Back-end**
 Para el caso de los comandos, hacemos la siguiente función donde se aplican condiciones para conseguir los distintos comandos.  
 
