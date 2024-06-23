@@ -65,7 +65,6 @@ Aquí tenemos un ejemplo de nuestra app Electron:
 
 ![foto_electron](https://github.com/zgalama/LTAW-Practicas/blob/main/P4/electron.jpg)
 
-Para otros funcionamientos, entrar al chat.
 ## **Mejoras**
 * Se muestra más detalles como son Arquitectura, máquina y directorio.
 
